@@ -1314,9 +1314,16 @@
       "homepage": "https://github.com/raymondkrahwinkel/AI-Cockpit/tree/main/docs/plugins",
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
-      "published": "2026-11-13",
-      "latestVersion": "0.8.3",
+      "published": "2026-11-30",
+      "latestVersion": "0.11.0",
       "versions": [
+        {
+          "version": "0.11.0",
+          "path": "gemini-provider/gemini-provider-0.11.0.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.189.0",
+          "sha256": "a54312ec19093a3a460d3207456638ef46e223e71740629e24b3fcb6dcf038da"
+        },
         {
           "version": "0.8.3",
           "path": "gemini-provider/gemini-provider-0.8.3.zip",
@@ -1543,9 +1550,34 @@
       "homepage": "https://github.com/raymondkrahwinkel/AI-Cockpit/tree/main/docs/plugins",
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
-      "published": "2026-11-27",
-      "latestVersion": "0.14.0",
+      "published": "2026-11-30",
+      "latestVersion": "0.17.2",
       "versions": [
+        {
+          "version": "0.17.2",
+          "path": "cli-agent-provider/cli-agent-provider-0.17.2-win-x64.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.189.0",
+          "sha256": "f89d3e89180402334dc6a8e19c2b4b9792eaf96dfb2dfec7363fe9d064430624",
+          "packages": {
+            "win-x64": {
+              "path": "cli-agent-provider/cli-agent-provider-0.17.2-win-x64.zip",
+              "sha256": "f89d3e89180402334dc6a8e19c2b4b9792eaf96dfb2dfec7363fe9d064430624"
+            },
+            "win-arm64": {
+              "path": "cli-agent-provider/cli-agent-provider-0.17.2-win-arm64.zip",
+              "sha256": "d4fdc4068abc43759b9cff8e25c7ff3cf2a21cfa676040d8eac48c1b7ad2a75f"
+            },
+            "linux-x64": {
+              "path": "cli-agent-provider/cli-agent-provider-0.17.2-linux-x64.zip",
+              "sha256": "1ebf523d46d77f1e32c62e31cf5b44e7fcddc1de56da07e8446d78a5e87e8cb9"
+            },
+            "linux-arm64": {
+              "path": "cli-agent-provider/cli-agent-provider-0.17.2-linux-arm64.zip",
+              "sha256": "edfcf9260d9cdd192f97ce148139496cdb787769428feb7a447b0907195ea756"
+            }
+          }
+        },
         {
           "version": "0.14.0",
           "path": "cli-agent-provider/cli-agent-provider-0.14.0-win-x64.zip",
@@ -2857,9 +2889,34 @@
       "homepage": "https://github.com/raymondkrahwinkel/AI-Cockpit/tree/main/docs/plugins",
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
-      "published": "2026-11-25",
-      "latestVersion": "0.36.3",
+      "published": "2026-11-30",
+      "latestVersion": "0.42.0",
       "versions": [
+        {
+          "version": "0.42.0",
+          "path": "claude-provider/claude-provider-0.42.0-win-x64.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.189.0",
+          "sha256": "e1fd0667ed78c85a6522f239fd3b3901edcbfc6cfd290b41ec9fd36881134d1e",
+          "packages": {
+            "win-x64": {
+              "path": "claude-provider/claude-provider-0.42.0-win-x64.zip",
+              "sha256": "e1fd0667ed78c85a6522f239fd3b3901edcbfc6cfd290b41ec9fd36881134d1e"
+            },
+            "win-arm64": {
+              "path": "claude-provider/claude-provider-0.42.0-win-arm64.zip",
+              "sha256": "212ca89fd31ffb91fca41b6476e852bd251b4bced19ddedffb8761d1ab7dd3a5"
+            },
+            "linux-x64": {
+              "path": "claude-provider/claude-provider-0.42.0-linux-x64.zip",
+              "sha256": "d93834dbccaff04deb45b6829a681389c3e9d5ef783e346d3451c51ecebe96f5"
+            },
+            "linux-arm64": {
+              "path": "claude-provider/claude-provider-0.42.0-linux-arm64.zip",
+              "sha256": "9ed4bc6226781febc69fe00a7f9c497cfac1d1b8884be21fbc087b959df772af"
+            }
+          }
+        },
         {
           "version": "0.36.3",
           "path": "claude-provider/claude-provider-0.36.3-win-x64.zip",
@@ -4952,9 +5009,16 @@
       "homepage": "https://github.com/raymondkrahwinkel/AI-Cockpit/tree/main/docs/plugins",
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
-      "published": "2026-11-26",
-      "latestVersion": "0.66.3",
+      "published": "2026-11-30",
+      "latestVersion": "0.67.0",
       "versions": [
+        {
+          "version": "0.67.0",
+          "path": "depot/depot-0.67.0.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.191.0",
+          "sha256": "f8983972b041b4bd0e1ae2984511c5a1cace316fcac5eaf28e07755801bc1dcc"
+        },
         {
           "version": "0.66.3",
           "path": "depot/depot-0.66.3.zip",
@@ -5383,9 +5447,16 @@
       "description": "Adds Grok (xAI) as a selectable session provider, over its OpenAI-compatible legacy chat-completions endpoint (api.x.ai/v1) via Microsoft.Extensions.AI. Runs the session's MCP tools through the cockpit, which gates every call. Configure an xAI API key and model (e.g. grok-4.6) per profile in Manage profiles. Experimental.",
       "author": "Cockpit",
       "featured": false,
-      "published": "2026-11-13",
-      "latestVersion": "0.5.3",
+      "published": "2026-11-30",
+      "latestVersion": "0.7.0",
       "versions": [
+        {
+          "version": "0.7.0",
+          "path": "grok-provider/grok-provider-0.7.0.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.189.0",
+          "sha256": "50533aef2f525eb80430834aed695fe18e53622f2640ab9b80bddcd8d02f0750"
+        },
         {
           "version": "0.5.3",
           "path": "grok-provider/grok-provider-0.5.3.zip",
@@ -5548,9 +5619,16 @@
       "description": "Adds OpenRouter as a selectable session provider, over its OpenAI-compatible chat-completions endpoint (openrouter.ai/api/v1) via Microsoft.Extensions.AI. Runs the session's MCP tools through the cockpit, which gates every call. Configure an OpenRouter API key and vendor/model id (e.g. anthropic/claude-sonnet-4.5) per profile in Manage profiles. Experimental.",
       "author": "Cockpit",
       "featured": false,
-      "published": "2026-11-13",
-      "latestVersion": "0.5.21",
+      "published": "2026-11-30",
+      "latestVersion": "0.7.0",
       "versions": [
+        {
+          "version": "0.7.0",
+          "path": "openrouter-provider/openrouter-provider-0.7.0.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.189.0",
+          "sha256": "54a169d39a89e2992fcfe39c89b61a8c5c209de1010090e38e114e4e04021c58"
+        },
         {
           "version": "0.5.21",
           "path": "openrouter-provider/openrouter-provider-0.5.21.zip",
@@ -6477,9 +6555,16 @@
         "planning-and-tracking-work"
       ],
       "featured": false,
-      "published": "2026-11-13",
-      "latestVersion": "0.9.1",
+      "published": "2026-11-30",
+      "latestVersion": "0.9.2",
       "versions": [
+        {
+          "version": "0.9.2",
+          "path": "schedules/schedules-0.9.2.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.176.0",
+          "sha256": "72a9df03a7731b8b3b75e95e4569eabb983a6f26d1ff71db2e5b152b8cb53dce"
+        },
         {
           "version": "0.9.1",
           "path": "schedules/schedules-0.9.1.zip",
@@ -7012,9 +7097,16 @@
       "homepage": "https://github.com/raymondkrahwinkel/AI-Cockpit/tree/main/docs/plugins",
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
-      "published": "2026-11-10",
-      "latestVersion": "0.8.6",
+      "published": "2026-11-30",
+      "latestVersion": "0.9.0",
       "versions": [
+        {
+          "version": "0.9.0",
+          "path": "productivity/productivity-0.9.0.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.189.0",
+          "sha256": "2a2a66d9085acfeb745034004e4905dee9c1d40df7e9ccde15ebedea7704ced9"
+        },
         {
           "version": "0.8.6",
           "path": "productivity/productivity-0.8.6.zip",
@@ -7138,9 +7230,16 @@
         "running-systems"
       ],
       "featured": false,
-      "published": "2026-11-25",
-      "latestVersion": "0.2.0",
+      "published": "2026-11-30",
+      "latestVersion": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "path": "bitwarden/bitwarden-0.2.1.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.190.0",
+          "sha256": "cab67904e12aea112aa6be5b8cb25ecac8fcb3804b58e2c4e68d626aa565beef"
+        },
         {
           "version": "0.2.0",
           "path": "bitwarden/bitwarden-0.2.0.zip",
@@ -7187,9 +7286,16 @@
         "running-systems"
       ],
       "featured": false,
-      "published": "2026-11-26",
-      "latestVersion": "0.3.1",
+      "published": "2026-11-30",
+      "latestVersion": "0.3.3",
       "versions": [
+        {
+          "version": "0.3.3",
+          "path": "onepassword/onepassword-0.3.3.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.190.0",
+          "sha256": "7b5c97366a4b20cd8a4694adeb1e1b41c6d3d96e332266c665c8e3bc80c025f8"
+        },
         {
           "version": "0.3.1",
           "path": "onepassword/onepassword-0.3.1.zip",
@@ -7210,6 +7316,27 @@
           "abstractionsVersion": 3,
           "minHostVersion": "0.182.0",
           "sha256": "a93b9c7d04f833be1b0f0a0158c2af5d868479283ef48f47331ec4980688d781"
+        }
+      ]
+    },
+    {
+      "id": "ssh",
+      "name": "SSH",
+      "description": "Reuse one local OpenSSH connection per host and session through cockpit-ssh.",
+      "author": "Cockpit",
+      "audience": [
+        "running-systems"
+      ],
+      "featured": false,
+      "published": "2026-11-30",
+      "latestVersion": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "ssh/ssh-0.1.0.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.191.0",
+          "sha256": "2f35c8a6f5f230fb36abeec37b3d032f1ca46ee92060f2c652d486d77edbf784"
         }
       ]
     }
