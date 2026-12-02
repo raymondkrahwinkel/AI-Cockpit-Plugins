@@ -5009,9 +5009,16 @@
       "homepage": "https://github.com/raymondkrahwinkel/AI-Cockpit/tree/main/docs/plugins",
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
-      "published": "2026-11-30",
-      "latestVersion": "0.67.0",
+      "published": "2026-12-02",
+      "latestVersion": "0.68.0",
       "versions": [
+        {
+          "version": "0.68.0",
+          "path": "depot/depot-0.68.0.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.192.0",
+          "sha256": "6aaa5b33ea170c39bfeff5803debca9866e592471f38086630f04c372ac18811"
+        },
         {
           "version": "0.67.0",
           "path": "depot/depot-0.67.0.zip",
