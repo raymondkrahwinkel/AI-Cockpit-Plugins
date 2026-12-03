@@ -1550,9 +1550,34 @@
       "homepage": "https://github.com/raymondkrahwinkel/AI-Cockpit/tree/main/docs/plugins",
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
-      "published": "2026-11-30",
-      "latestVersion": "0.17.2",
+      "published": "2026-12-03",
+      "latestVersion": "0.17.3",
       "versions": [
+        {
+          "version": "0.17.3",
+          "path": "cli-agent-provider/cli-agent-provider-0.17.3-win-x64.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.189.0",
+          "sha256": "2a7d081601af21aed64644c3a52962880c752450806a4eb37e27175ec8681adf",
+          "packages": {
+            "win-x64": {
+              "path": "cli-agent-provider/cli-agent-provider-0.17.3-win-x64.zip",
+              "sha256": "2a7d081601af21aed64644c3a52962880c752450806a4eb37e27175ec8681adf"
+            },
+            "win-arm64": {
+              "path": "cli-agent-provider/cli-agent-provider-0.17.3-win-arm64.zip",
+              "sha256": "3fdd442cf7e0611d9cb08f5d897bd004fa7c6c87aea2c228c380b281124775d7"
+            },
+            "linux-x64": {
+              "path": "cli-agent-provider/cli-agent-provider-0.17.3-linux-x64.zip",
+              "sha256": "39c0ace0374d9722aedebe5c736877d17b5f64264ab64ba6f24fc6451c3596b4"
+            },
+            "linux-arm64": {
+              "path": "cli-agent-provider/cli-agent-provider-0.17.3-linux-arm64.zip",
+              "sha256": "5b1220821812ea0c9807ebccbcc1efcb04ca04a5d0b2a9fa101976079cc24425"
+            }
+          }
+        },
         {
           "version": "0.17.2",
           "path": "cli-agent-provider/cli-agent-provider-0.17.2-win-x64.zip",
@@ -5009,9 +5034,16 @@
       "homepage": "https://github.com/raymondkrahwinkel/AI-Cockpit/tree/main/docs/plugins",
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
-      "published": "2026-12-02",
-      "latestVersion": "0.68.0",
+      "published": "2026-12-03",
+      "latestVersion": "0.69.1",
       "versions": [
+        {
+          "version": "0.69.1",
+          "path": "depot/depot-0.69.1.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.192.0",
+          "sha256": "2005948c1a59fd80720ba1ac925e8b7dca835a81e4622cfc6a8b422b90876d59"
+        },
         {
           "version": "0.68.0",
           "path": "depot/depot-0.68.0.zip",
@@ -6661,9 +6693,34 @@
       "homepage": "https://github.com/raymondkrahwinkel/AI-Cockpit/tree/main/docs/plugins",
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
-      "published": "2026-11-25",
-      "latestVersion": "0.12.7",
+      "published": "2026-12-03",
+      "latestVersion": "0.13.0",
       "versions": [
+        {
+          "version": "0.13.0",
+          "path": "browser/browser-0.13.0-win-x64.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.152.0",
+          "sha256": "e7ce582729fb03404a1b061efbec9276f537a507637e611975ef4487aac4dc14",
+          "packages": {
+            "win-x64": {
+              "path": "browser/browser-0.13.0-win-x64.zip",
+              "sha256": "e7ce582729fb03404a1b061efbec9276f537a507637e611975ef4487aac4dc14"
+            },
+            "win-arm64": {
+              "path": "browser/browser-0.13.0-win-arm64.zip",
+              "sha256": "9cb1a4c7aec16a35adc16177d6fc8c92f7630a81048b422c9fa5c27ebd66d4fa"
+            },
+            "linux-x64": {
+              "path": "browser/browser-0.13.0-linux-x64.zip",
+              "sha256": "25c8359b9ab0a84caa7954a1dbad27370967891f1b101e8222d774d0b5167f88"
+            },
+            "linux-arm64": {
+              "path": "browser/browser-0.13.0-linux-arm64.zip",
+              "sha256": "8b702d775e363e508e4d5baec230be5796a89c58664d8a96cb2d5557690c6464"
+            }
+          }
+        },
         {
           "version": "0.12.7",
           "path": "browser/browser-0.12.7-win-x64.zip",
@@ -7237,9 +7294,16 @@
         "running-systems"
       ],
       "featured": false,
-      "published": "2026-12-01",
-      "latestVersion": "0.3.0",
+      "published": "2026-12-03",
+      "latestVersion": "0.3.1",
       "versions": [
+        {
+          "version": "0.3.1",
+          "path": "bitwarden/bitwarden-0.3.1.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.190.0",
+          "sha256": "7e2e58f01d08d7041b676c1a5aaf0664ba5f58116ffacca2cc39870db7187864"
+        },
         {
           "version": "0.3.0",
           "path": "bitwarden/bitwarden-0.3.0.zip",
