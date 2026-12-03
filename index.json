@@ -7327,8 +7327,15 @@
       ],
       "featured": false,
       "published": "2026-12-03",
-      "latestVersion": "0.4.0",
+      "latestVersion": "0.4.1",
       "versions": [
+        {
+          "version": "0.4.1",
+          "path": "bitwarden/bitwarden-0.4.1.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.190.0",
+          "sha256": "05507e9442fbab1fddbc52a67d53d5da416e88f57477f2cb6257ad3be151f15b"
+        },
         {
           "version": "0.4.0",
           "path": "bitwarden/bitwarden-0.4.0.zip",
