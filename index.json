@@ -7495,6 +7495,27 @@
           "sha256": "2f35c8a6f5f230fb36abeec37b3d032f1ca46ee92060f2c652d486d77edbf784"
         }
       ]
+    },
+    {
+      "id": "strata-provider",
+      "name": "Strata",
+      "description": "Runs local Strata models on demand through the OpenAI-compatible API.",
+      "author": "Cockpit",
+      "category": "AI providers",
+      "homepage": "https://github.com/Niko1221/Strata",
+      "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
+      "featured": false,
+      "published": "2026-12-05",
+      "latestVersion": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "strata-provider/strata-provider-0.1.0.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.189.0",
+          "sha256": "0c77169ba0d4fa57175b2eecc281fec7ee766d5e580491598f4277327d6e6648"
+        }
+      ]
     }
   ],
   "templates": [
