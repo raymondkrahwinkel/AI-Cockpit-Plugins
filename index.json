@@ -7506,8 +7506,15 @@
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
       "published": "2026-12-06",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "path": "strata-provider/strata-provider-0.2.0.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.189.0",
+          "sha256": "25fb45756ab0173293162a1c7bd04338dbb70fb26459bf4f9fc49975da4a1027"
+        },
         {
           "version": "0.1.2",
           "path": "strata-provider/strata-provider-0.1.2.zip",
