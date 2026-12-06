@@ -7505,9 +7505,16 @@
       "homepage": "https://github.com/Niko1221/Strata",
       "repository": "https://github.com/raymondkrahwinkel/AI-Cockpit",
       "featured": false,
-      "published": "2026-12-05",
-      "latestVersion": "0.1.0",
+      "published": "2026-12-06",
+      "latestVersion": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "path": "strata-provider/strata-provider-0.1.1.zip",
+          "abstractionsVersion": 3,
+          "minHostVersion": "0.189.0",
+          "sha256": "ff41959cf9f91961a8b253a4b760d634e97eebada5359cd30abe295189b7a744"
+        },
         {
           "version": "0.1.0",
           "path": "strata-provider/strata-provider-0.1.0.zip",
